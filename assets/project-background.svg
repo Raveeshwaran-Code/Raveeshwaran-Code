@@ -1,0 +1,19 @@
+<svg width="1600" height="90" viewBox="0 0 1600 90" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project showcase section divider">
+  <title>Project showcase divider</title>
+  <defs>
+    <linearGradient id="pbGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070b10" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#0b1118"/>
+      <stop offset="88%" stop-color="#0b1118"/>
+      <stop offset="100%" stop-color="#070b10" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="90" fill="url(#pbGrad)"/>
+  <line x1="40" y1="45" x2="620" y2="45" stroke="#1c3348" stroke-width="2"/>
+  <line x1="980" y1="45" x2="1560" y2="45" stroke="#1c3348" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="6" fill="#e7edf2" text-anchor="middle">
+    <text x="800" y="55">PROJECT&#160;SHOWCASE</text>
+  </g>
+  <circle cx="620" cy="45" r="4" fill="#2fb8ff"/>
+  <circle cx="980" cy="45" r="4" fill="#2fb8ff"/>
+</svg>

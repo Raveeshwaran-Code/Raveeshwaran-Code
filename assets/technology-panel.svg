@@ -1,0 +1,54 @@
+<svg width="1000" height="200" viewBox="0 0 1000 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Technology toolkit: Python, C, HTML, CSS, JavaScript">
+  <title>Technology toolkit</title>
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121923"/>
+      <stop offset="100%" stop-color="#0a0f16"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="200" fill="none"/>
+
+  <g font-family="Arial, sans-serif">
+    <!-- Python -->
+    <g transform="translate(20,20)">
+      <rect width="180" height="160" rx="14" fill="url(#cardBg)" stroke="#1c3348" stroke-width="1.5"/>
+      <rect width="180" height="160" rx="14" fill="none" stroke="#2fb8ff" stroke-width="1" opacity="0">
+        <animate attributeName="opacity" values="0;0.6;0" dur="3s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+      <path d="M90 36 q-26 0 -26 22 v14 h26 v8 h-36 q-14 0 -14 26 q0 26 14 26 h12 v-20 q0-18 18-18 h24 q16 0 16-16 v-24 q0-18-18-18 z" fill="#2fb8ff" transform="translate(-35,-6) scale(0.85)"/>
+      <path d="M90 36 q26 0 26 22 v14 h-26 v8 h36 q14 0 14 26 q0 26 -14 26 h-12 v-20 q0-18 -18-18 h-24 q-16 0 -16-16 v-24 q0-18 18-18 z" fill="#8fe9ff" transform="translate(35,70) scale(0.85) rotate(180)"/>
+      <text x="90" y="140" text-anchor="middle" font-size="18" font-weight="700" fill="#e7edf2" letter-spacing="1">Python</text>
+    </g>
+
+    <!-- C -->
+    <g transform="translate(220,20)">
+      <rect width="180" height="160" rx="14" fill="url(#cardBg)" stroke="#1c3348" stroke-width="1.5"/>
+      <circle cx="90" cy="68" r="38" fill="none" stroke="#5fa0ff" stroke-width="10"/>
+      <path d="M128 68 A38 38 0 1 1 115 36" fill="none" stroke="#0a0f16" stroke-width="12"/>
+      <text x="90" y="78" text-anchor="middle" font-size="34" font-weight="900" fill="#cfe3ff">C</text>
+      <text x="90" y="140" text-anchor="middle" font-size="18" font-weight="700" fill="#e7edf2" letter-spacing="1">C</text>
+    </g>
+
+    <!-- HTML -->
+    <g transform="translate(420,20)">
+      <rect width="180" height="160" rx="14" fill="url(#cardBg)" stroke="#1c3348" stroke-width="1.5"/>
+      <path d="M62 34 h56 l-5 70 -23 8 -23-8 -5-70 z" fill="none" stroke="#ff8a5c" stroke-width="4"/>
+      <text x="90" y="140" text-anchor="middle" font-size="18" font-weight="700" fill="#e7edf2" letter-spacing="1">HTML</text>
+    </g>
+
+    <!-- CSS -->
+    <g transform="translate(620,20)">
+      <rect width="180" height="160" rx="14" fill="url(#cardBg)" stroke="#1c3348" stroke-width="1.5"/>
+      <path d="M62 34 h56 l-5 70 -23 8 -23-8 -5-70 z" fill="none" stroke="#5fa0ff" stroke-width="4"/>
+      <text x="90" y="140" text-anchor="middle" font-size="18" font-weight="700" fill="#e7edf2" letter-spacing="1">CSS</text>
+    </g>
+
+    <!-- JavaScript -->
+    <g transform="translate(820,20)">
+      <rect width="180" height="160" rx="14" fill="url(#cardBg)" stroke="#1c3348" stroke-width="1.5"/>
+      <rect x="54" y="30" width="72" height="72" rx="10" fill="none" stroke="#f0d050" stroke-width="4"/>
+      <text x="90" y="78" text-anchor="middle" font-size="26" font-weight="900" fill="#f0d050">JS</text>
+      <text x="90" y="140" text-anchor="middle" font-size="18" font-weight="700" fill="#e7edf2" letter-spacing="1">JavaScript</text>
+    </g>
+  </g>
+</svg>

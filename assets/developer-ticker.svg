@@ -1,0 +1,34 @@
+<svg width="1600" height="64" viewBox="0 0 1600 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Scrolling technology ticker">
+  <title>Technology ticker: Python, C, HTML, CSS, JavaScript</title>
+  <defs>
+    <linearGradient id="tickerBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f16"/>
+      <stop offset="100%" stop-color="#05080c"/>
+    </linearGradient>
+    <linearGradient id="fadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#05080c" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#05080c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#05080c" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#05080c" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="tickerClip"><rect width="1600" height="64"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="64" fill="url(#tickerBg)"/>
+  <rect y="0" width="1600" height="1" fill="#1c3348"/>
+  <rect y="63" width="1600" height="1" fill="#1c3348"/>
+
+  <g clip-path="url(#tickerClip)" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="3">
+    <g fill="#8fe9ff">
+      <text x="0" y="40">&#8226;&#160; PYTHON &#160;&#160;&#160; C &#160;&#160;&#160; HTML &#160;&#160;&#160; CSS &#160;&#160;&#160; JAVASCRIPT &#160;&#160;&#160; &#8226;&#160; LEARNING &#160;&#160;&#160; BUILDING &#160;&#160;&#160; SHIPPING &#160;&#160;&#160;</text>
+      <text x="1120" y="40">&#8226;&#160; PYTHON &#160;&#160;&#160; C &#160;&#160;&#160; HTML &#160;&#160;&#160; CSS &#160;&#160;&#160; JAVASCRIPT &#160;&#160;&#160; &#8226;&#160; LEARNING &#160;&#160;&#160; BUILDING &#160;&#160;&#160; SHIPPING &#160;&#160;&#160;</text>
+      <text x="2240" y="40">&#8226;&#160; PYTHON &#160;&#160;&#160; C &#160;&#160;&#160; HTML &#160;&#160;&#160; CSS &#160;&#160;&#160; JAVASCRIPT &#160;&#160;&#160; &#8226;&#160; LEARNING &#160;&#160;&#160; BUILDING &#160;&#160;&#160; SHIPPING &#160;&#160;&#160;</text>
+      <animateTransform attributeName="transform" type="translate" from="0,0" to="-1120,0" dur="16s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <rect width="90" height="64" fill="url(#fadeL)"/>
+  <rect x="1510" width="90" height="64" fill="url(#fadeR)"/>
+</svg>

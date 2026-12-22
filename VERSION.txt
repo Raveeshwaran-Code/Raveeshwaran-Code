@@ -1,0 +1,48 @@
+Raveeshwaran — Cinematic GitHub Profile
+Version: 6.0
+Built: 2026-12-22
+
+Changes from V4:
+- Full cinematic hero banner (assets/hero.svg) with metallic 3D-style
+  typography, animated light sweep, HUD corner brackets, scanning-line
+  effect and an abstract geometric silhouette (no generated face/portrait,
+  per the brief's "avoid generic AI-generated faces" rule).
+- Animated horizontal technology ticker (assets/developer-ticker.svg),
+  seamless-loop verified against measured text width.
+- Animated terminal with typing cursor and scanning-line sweep
+  (assets/terminal-motion.svg).
+- Animated 4-stage workflow diagram: Learn -> Build -> Test -> Ship
+  (assets/workflow.svg).
+- Custom technology toolkit cards for Python, C, HTML, CSS, JavaScript
+  (assets/technology-panel.svg) — built as original vector icons rather
+  than third-party logo embeds, to avoid external image dependencies.
+- Section divider graphics with a moving highlight (assets/divider.svg,
+  assets/project-background.svg, assets/contribution-background.svg).
+- Premium contact panel (assets/contact.svg).
+- Two GitHub Actions workflows added: github-snake.yml and
+  contribution-3d.yml, generating real contribution visuals with no
+  invented statistics.
+- Project showcase section: left as a clearly marked, honest placeholder
+  (no fabricated repositories, descriptions or stats) because this build
+  session could not reach a live listing of github.com/Raveeshwaran-Code's
+  repositories. See SETUP.md section 4 to finish this section with real
+  data.
+
+Known deviations from the original file-structure request:
+- developer-ticker and terminal-motion are shipped as animated .svg files
+  instead of .gif. Reason: GitHub README markdown and custom CSS/JS are not
+  executed, but native SVG animation (<animate>/<animateTransform>) IS
+  rendered even when the SVG is loaded as an <img>, giving smooth,
+  resolution-independent animation at a fraction of a GIF's file size and
+  without needing a frame-rendering pipeline. This keeps the "no broken
+  images, no heavy assets" goal from Section 8 of the brief.
+
+Validation performed before packaging:
+- Every .svg file parses as well-formed XML (xml.dom.minidom).
+- Every .yml workflow parses as valid YAML (PyYAML).
+- hero.svg, developer-ticker.svg, terminal-motion.svg, workflow.svg,
+  technology-panel.svg and contact.svg were rendered with a headless
+  Chromium browser and visually inspected; the ticker's loop point was
+  corrected against a measured text width to remove a visible overlap.
+- Every image reference in README.md was checked against the files that
+  actually exist in this package.

@@ -1,0 +1,27 @@
+<svg width="1600" height="160" viewBox="0 0 1600 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Decorative cinematic background panel">
+  <title>Decorative background panel</title>
+  <defs>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070b10"/>
+      <stop offset="50%" stop-color="#0c131b"/>
+      <stop offset="100%" stop-color="#070b10"/>
+    </linearGradient>
+    <linearGradient id="edgeGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2fb8ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2fb8ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2fb8ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="brushed" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <rect width="6" height="6" fill="#0c131b"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#15202b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="160" fill="url(#panelGrad)"/>
+  <rect width="1600" height="160" fill="url(#brushed)" opacity="0.5"/>
+  <rect x="0" y="0" width="1600" height="2" fill="url(#edgeGlow)">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="0" y="158" width="1600" height="2" fill="url(#edgeGlow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite"/>
+  </rect>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="1600" height="26" viewBox="0 0 1600 26" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Decorative animated divider">
+  <title>Decorative divider</title>
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2fb8ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#6fe8ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2fb8ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect y="12" width="1600" height="1.5" fill="#1c3348"/>
+  <rect x="-400" y="11" width="400" height="3" fill="url(#divGrad)">
+    <animate attributeName="x" from="-400" to="1600" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="800" cy="13" r="3.5" fill="#6fe8ff"/>
+</svg>

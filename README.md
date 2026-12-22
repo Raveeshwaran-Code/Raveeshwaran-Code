@@ -1,16 +1,130 @@
-## Hi there 👋
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/hero.svg" width="100%" alt="Raveeshwaran — Computer Science Student" />
+
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/developer-ticker.svg" width="100%" alt="Technology ticker: Python, C, HTML, CSS, JavaScript" />
+
+<br/>
+
+<a href="https://raveeshwaran-code.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-0B91B5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/raveeshwaran-m"><img src="https://img.shields.io/badge/LINKEDIN-263746?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mraveeshwaran6@gmail.com"><img src="https://img.shields.io/badge/EMAIL-263746?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/Raveeshwaran-Code"><img src="https://img.shields.io/badge/GITHUB-263746?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/hero-background.svg" width="100%" alt="" />
+
+## ABOUT
+
+<img align="right" width="40%" src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/terminal-motion.svg" alt="Animated developer terminal" />
+
+I'm **Raveeshwaran**, a Computer Science student focused on learning programming and building practical, working software — not just following tutorials.
+
+- 🧠 Practising programming fundamentals with **Python** and **C**.
+- 🌐 Learning web development with **HTML, CSS and JavaScript**.
+- 🛠️ Improving through hands-on projects and real problem-solving.
+- 📈 Interested in writing clean, useful and reliable code.
+
+**My approach:** Learn the fundamentals. Build real things. Improve with every iteration.
+
+<br clear="right" />
+
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/divider.svg" width="100%" alt="" />
+
+## DEVELOPMENT WORKFLOW
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/workflow.svg" width="100%" alt="Learn, build, test, ship" />
+</div>
+
+## TECHNOLOGY STACK
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/technology-panel.svg" width="100%" alt="Python, C, HTML, CSS, JavaScript" />
+</div>
+
+*These are the technologies I'm currently learning and actively using — this isn't a claim of expert-level proficiency.*
+
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/divider.svg" width="100%" alt="" />
+
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/project-background.svg" width="100%" alt="Project showcase" />
 
 <!--
-**Raveeshwaran-Code/Raveeshwaran-Code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  REAL PROJECTS ONLY — nothing below is invented.
+  I could not reach your live github.com/Raveeshwaran-Code repository list
+  from this session to pull exact names/descriptions automatically, so this
+  section ships as a clearly-marked placeholder instead of guessed data, per
+  your own "do not fabricate" instruction. Replace this block with your
+  actual repositories — see SETUP.md, section "Filling in real projects",
+  for the exact card markup to copy per project.
 -->
+
+<div align="center">
+
+> **Repository showcase — placeholder**
+> Real project cards go here. Tell me your repo names (or let me reconnect to
+> your GitHub account) and I'll swap this block for actual cinematic project
+> cards with real names, descriptions, languages and links — no invented
+> stats, ever.
+
+<a href="https://github.com/Raveeshwaran-Code?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-0B91B5?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+<a href="https://raveeshwaran-code.github.io"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-263746?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/divider.svg" width="100%" alt="" />
+
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/contribution-background.svg" width="100%" alt="Contribution graphics" />
+
+The visuals below are generated automatically by the GitHub Actions workflows in this repository (`.github/workflows/`). They use your **real** contribution data — nothing here is a fabricated number.
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution graph — generated by GitHub Actions" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/output/github-snake.svg" width="100%" alt="Contribution snake — generated by GitHub Actions" />
+
+</div>
+
+> Both images only appear **after** their workflow has run at least once in your repository (Actions tab → run manually, or wait for the daily schedule). If an image looks broken before that, this is expected — see **SETUP.md → Troubleshooting**.
+
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/divider.svg" width="100%" alt="" />
+
+## CONTACT
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Raveeshwaran-Code/Raveeshwaran-Code/main/assets/contact.svg" width="100%" alt="Contact Raveeshwaran" />
+
+<br/>
+
+<a href="mailto:mraveeshwaran6@gmail.com">Email</a> ·
+<a href="https://linkedin.com/in/raveeshwaran-m">LinkedIn</a> ·
+<a href="https://raveeshwaran-code.github.io">Portfolio</a> ·
+<a href="https://github.com/Raveeshwaran-Code">GitHub</a>
+
+<br/><br/>
+
+**Keep coding. Keep growing.**
+
+</div>
+
+---
+
+<details>
+<summary><b>Implementation notes (click to expand)</b></summary>
+
+- All custom SVG artwork lives in this repository under `assets/` and is referenced with absolute `raw.githubusercontent.com` URLs — the same pattern GitHub itself recommends, so images don't break on relative-path edge cases.
+- Animation is done entirely with native SVG (`<animate>`, `<animateTransform>`, masks). GitHub strips `<script>` tags from SVGs and README `<style>`/custom CSS is not executed, so every moving element here uses SVG's own built-in, sanitizer-safe animation primitives instead of JavaScript or external CSS. This is why `terminal-motion` and `developer-ticker` are animated `.svg` files rather than `.gif` — it keeps file size small, text crisp at any zoom level, and avoids the "re-render frames every time you change a word" cost of a GIF.
+- The project showcase is intentionally a placeholder, not invented content. Fill it in with your real repositories (see SETUP.md).
+- The 3D contribution graph and contribution snake are produced by the two workflows in `.github/workflows/`, driven by your real commit history — no fake contribution counts appear anywhere in this profile.
+- GitHub README files render Markdown and a restricted subset of HTML; they do not execute arbitrary JavaScript or load external stylesheets. Nothing in this profile depends on either.
+
+</details>
+
+<div align="center">
+<sub>RAVEESHWARAN • 2026 — Building a better future with code 💙</sub>
+</div>

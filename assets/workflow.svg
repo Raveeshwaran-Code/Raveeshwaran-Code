@@ -1,0 +1,43 @@
+<svg width="1600" height="200" viewBox="0 0 1600 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated development workflow: Learn, Build, Test, Ship">
+  <title>Development workflow</title>
+  <defs>
+    <linearGradient id="wfBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070b10"/>
+      <stop offset="100%" stop-color="#0b1118"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="200" fill="url(#wfBg)"/>
+
+  <line x1="120" y1="100" x2="1480" y2="100" stroke="#1c3348" stroke-width="3"/>
+  <line x1="120" y1="100" x2="1480" y2="100" stroke="#2fb8ff" stroke-width="1.5" stroke-dasharray="10 10" opacity="0.7">
+    <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2.5s" repeatCount="indefinite"/>
+  </line>
+
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(220,100)">
+      <circle r="34" fill="#0e1824" stroke="#2fb8ff" stroke-width="2"/>
+      <text text-anchor="middle" y="7" font-size="22" fill="#8fe9ff">&#9998;</text>
+      <text text-anchor="middle" y="64" font-size="16" fill="#c7d4df" letter-spacing="2">LEARN</text>
+    </g>
+    <g transform="translate(673,100)">
+      <circle r="34" fill="#0e1824" stroke="#2fb8ff" stroke-width="2"/>
+      <text text-anchor="middle" y="7" font-size="22" fill="#8fe9ff">&#60;/&#62;</text>
+      <text text-anchor="middle" y="64" font-size="16" fill="#c7d4df" letter-spacing="2">BUILD</text>
+    </g>
+    <g transform="translate(1126,100)">
+      <circle r="34" fill="#0e1824" stroke="#2fb8ff" stroke-width="2"/>
+      <text text-anchor="middle" y="7" font-size="22" fill="#8fe9ff">&#10003;</text>
+      <text text-anchor="middle" y="64" font-size="16" fill="#c7d4df" letter-spacing="2">TEST</text>
+    </g>
+    <g transform="translate(1480,100)">
+      <circle r="34" fill="#0e1824" stroke="#2fb8ff" stroke-width="2"/>
+      <text text-anchor="middle" y="8" font-size="24" fill="#8fe9ff">&#8599;</text>
+      <text text-anchor="middle" y="64" font-size="16" fill="#c7d4df" letter-spacing="2">SHIP</text>
+    </g>
+  </g>
+
+  <circle r="7" fill="#6fe8ff">
+    <animateMotion dur="5s" repeatCount="indefinite" path="M 220,100 L 1480,100"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.9;1" dur="5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
