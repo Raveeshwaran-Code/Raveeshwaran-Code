@@ -1,0 +1,42 @@
+name: Generate 3D Contribution Graph
+
+# Builds a real, data-driven 3D view of your GitHub contribution calendar and
+# commits the generated SVGs straight into this repository's main branch,
+# under profile-3d-contrib/. README.md displays the generated files from
+# there. No contribution numbers are invented here — everything comes from
+# your actual public commit history.
+#
+# Docs for the underlying action:
+# https://github.com/yoshi389111/github-profile-3d-contrib
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # once a day, at 00:00 UTC
+  workflow_dispatch: {}
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate-3d-contrib:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate the 3D contribution graphs
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit generated graphs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A profile-3d-contrib/
+          git diff --staged --quiet || git commit -m "chore: update 3D contribution graph [skip ci]"
+          git push
